@@ -39,7 +39,11 @@ The frontend reads `VITE_API_URL` from `frontend/.env.development` (default `htt
 
 ## Deployment
 
-The `Dockerfile` builds the React app and serves it from Django (WhiteNoise), so the whole app runs
+**Vercel (used for the live demo):** `vercel.json` builds the React app as static files and runs
+Django as a Python serverless function (`api/index.py`). Import the repo in Vercel; no settings or
+environment variables are required.
+
+**Docker:** the `Dockerfile` builds the React app and serves it from Django (WhiteNoise), so the whole app runs
 as one service. Any Docker host works (Render, Railway, Fly.io, Dokploy).
 
 | Variable | Example |
