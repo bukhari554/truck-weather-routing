@@ -4,7 +4,7 @@ A React + Django app that helps a truck driver pick the safest route between two
 compares three route options using the hourly weather forecast **at the time the truck is expected
 to reach each checkpoint**, applies the wind/rain/snow and load rules, and recommends a route.
 
-**Live demo:** _add link_ · **Walkthrough:** _add Loom link_
+**Live demo:** https://truck-weather-routing-amber.vercel.app · **Walkthrough:** _add Loom link_
 
 ## Features
 
